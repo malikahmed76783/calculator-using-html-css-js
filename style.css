@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e1e; /* dark gray */
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+  width: 360px;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 24px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: #2c2c2c;
+  color: white;
+  text-align: right;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+  background: lightgray;        /* light gray button background */
+  color: #2e2e2e;              /* dark gray text (not same as body) */
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Operators in red */
+button:nth-child(5),
+button:nth-child(9),
+button:nth-child(13),
+button:nth-child(17) {
+  background: #e63946;
+  color: #fff; /* white text on red */
+}
+
+/* Equals in green */
+button:nth-last-child(1) {
+  background: #2a9d8f;
+  color: #fff; /* white text on green */
+}
+
+/* C and DEL styled different */
+button:nth-child(1) {
+  background: #ff4757; /* bright red for Clear */
+  color: #fff;
+}
+
+button:nth-child(2) {
+  background: #ffa502; /* orange for Delete */
+  color: #fff;
+}
